@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Create Rider Profile</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/crypto-js/4.1.1/crypto-js.min.js"></script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+
+</head>
+
+<body>
+
+<h2>Create Rider Emergency Profile</h2>
+
+<input id="name" placeholder="Name">
+
+<input id="age" placeholder="Age">
+
+<input id="blood" placeholder="Blood Group">
+
+<input id="address" placeholder="Address">
+
+<input id="contact" placeholder="Emergency Contact">
+
+<h3>Upload Bike Documents</h3>
+
+<label>RC Book</label>
+<input type="file" id="rc">
+
+<label>Insurance</label>
+<input type="file" id="insurance">
+
+<label>Driving License</label>
+<input type="file" id="license">
+
+<br><br>
+
+<input type="password" id="pass" placeholder="Create password">
+
+<br><br>
+
+<button onclick="createProfile()">Generate QR</button>
+
+<h3>Your QR Code</h3>
+
+<div id="qrcode"></div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
